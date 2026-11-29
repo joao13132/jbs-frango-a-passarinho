@@ -1,0 +1,86 @@
+JBS — JORNADA DO FRANGO A PASSARINHO
+====================================
+
+ESTRUTURA DOS ARQUIVOS
+----------------------
+index.html  -> Estrutura e conteúdo das telas, textos, seções, formulários e imagens.
+style.css   -> Aparência visual: cores, fontes, tamanhos, posicionamento, animações e responsividade.
+script.js   -> Funcionalidades: login demonstrativo, personalização, salvamento, imagens e navegação.
+
+COMO ABRIR
+----------
+1. Extraia todos os arquivos do ZIP para a mesma pasta.
+2. Não renomeie os arquivos nem os separe: eles precisam ficar juntos.
+3. Abra index.html no Google Chrome, Edge ou Firefox.
+4. Credenciais iniciais da demonstração:
+   Usuário: jbs
+   Senha: 2026
+
+COMO PERSONALIZAR SEM PROGRAMAR
+-------------------------------
+1. Na tela de login, clique em “Ajustes do apresentador”.
+2. Altere usuário, senha, URLs das fotos e valores de referência.
+3. Clique em “Salvar alterações”.
+4. As configurações ficam guardadas no navegador usado na apresentação.
+
+COMO TROCAR AS IMAGENS PELO CÓDIGO
+---------------------------------
+No arquivo script.js, procure o objeto DEFAULT_CONFIG, no início do arquivo.
+As imagens estão na propriedade images:
+- hero: imagem de capa e fundo do login;
+- process: seleção e preparação;
+- cut: corte e separação;
+- season: esteira e tempero;
+- truck: transporte refrigerado;
+- meal: produto servido à mesa.
+
+Troque o endereço entre aspas pela URL direta da imagem. Recomenda-se usar imagens
+em HTTPS e links que abram diretamente o arquivo de imagem (JPG, PNG ou WEBP).
+Também é possível selecionar URLs pelo painel do apresentador.
+
+COMO ALTERAR O USUÁRIO E A SENHA PADRÃO PELO CÓDIGO
+--------------------------------------------------
+No início de script.js, dentro de DEFAULT_CONFIG, altere:
+  login: { username: 'jbs', password: '2026' }
+
+Para mudar os valores de referência exibidos na apresentação, altere:
+  labels: { weight: '1 kg', seasoning: '8 g' }
+
+ONDE ALTERAR O CONTEÚDO E O VISUAL
+---------------------------------
+- Textos, títulos e etapas: edite os elementos correspondentes em index.html.
+- Cores principais: procure as variáveis no começo de style.css, dentro de :root.
+  Exemplo: --red controla a cor de destaque usada em botões e elementos gráficos.
+- Layout para celular: procure as regras @media no final de style.css.
+- Comportamentos e funções: consulte os comentários no arquivo script.js. Cada função
+  possui uma explicação logo acima do bloco correspondente.
+
+O QUE CADA FUNÇÃO PRINCIPAL FAZ (script.js)
+-------------------------------------------
+- readConfig(): busca as personalizações guardadas no navegador ou carrega os padrões.
+- applyImages(): atualiza as imagens, o fundo do login e os valores de peso e tempero.
+- unlock(): fecha a tela de login e libera a apresentação.
+- handleLoginSubmit(): confere o usuário e a senha informados.
+- openSettings(): abre e preenche o painel de personalização.
+- closeSettings(): fecha o painel de personalização.
+- handleSettingsSubmit(): lê, aplica e salva as novas configurações.
+- resetSettings(): restaura as configurações originais do projeto.
+- showToast(): mostra mensagens temporárias na tela.
+- IntersectionObserver de .reveal: revela os blocos conforme o visitante rola a página.
+- IntersectionObserver das seções: atualiza o marcador da etapa que está em destaque.
+- Eventos de navegação: levam às etapas, voltam ao topo e controlam o menu para celular.
+
+OBSERVAÇÕES IMPORTANTES
+-----------------------
+- O login é cenográfico e executado no navegador. Não é autenticação segura e não deve
+  ser usado para proteger dados reais ou confidenciais.
+- As personalizações usam localStorage. Elas ficam no navegador atual e não são
+  transferidas automaticamente para outro computador.
+- As imagens iniciais são ilustrativas e carregadas de links externos. É necessária
+  conexão com a internet para exibi-las. Dê preferência a fotos autorizadas da unidade.
+- O fluxo de produção foi montado a partir das informações compartilhadas para o SIPOC.
+  Ajuste nomes e sequência conforme o processo real da unidade.
+- “1 kg” e “8 g” são valores de referência informados para esta apresentação. Valide
+  peso, dosagem, conservação e demais parâmetros com a liderança ou documentação oficial.
+- Não foram incluídas temperaturas específicas para a cadeia fria. Siga os padrões e
+  procedimentos aplicáveis da unidade.

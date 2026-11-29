@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111113" />
+  <meta name="description" content="Uma jornada visual pelo processo do frango a passarinho: da produção à mesa do consumidor." />
+  <title>JBS | Jornada do Frango a Passarinho</title>
+  <!-- Aparência do site: cores, fontes, espaçamentos e responsividade. -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+  <div class="noise"></div>
+
+  <!-- TELA DE ACESSO: credenciais iniciais podem ser alteradas no painel do apresentador. -->
+  <section class="login-screen" id="loginScreen" aria-label="Acesso à apresentação">
+    <div class="login-top container">
+      <a class="brand" href="#inicio" aria-label="JBS apresentação">
+        <span class="brand-mark">JBS</span>
+        <span><span class="brand-name">JBS</span><span class="brand-sub">JORNADA DO PRODUTO</span></span>
+      </a>
+      <div class="top-status"><span class="status-dot"></span> Sistema de apresentação online</div>
+    </div>
+    <div class="login-layout">
+      <div class="login-intro">
+        <span class="eyebrow">Protocolo de rastreabilidade · 001</span>
+        <h1 class="display"><span>Do início</span><span class="stroke">à sua mesa.</span></h1>
+        <p>Uma jornada por trás do frango a passarinho. Acompanhe cada etapa: da preparação na indústria até o produto chegar ao consumidor em boas condições.</p>
+        <div class="login-meta">
+          <div><strong>01—08</strong><span>Etapas da jornada</span></div>
+          <div><strong>100%</strong><span>Foco no processo</span></div>
+          <div><strong>JBS</strong><span>Apresentação</span></div>
+        </div>
+      </div>
+      <form class="login-card" id="loginForm">
+        <div class="card-topline"><span class="card-code">AUTH / ACCESS GATE</span><span class="card-signal"><i class="status-dot"></i> aguardando acesso</span></div>
+        <h2 class="display">Acesso ao<br><span class="accent">sistema.</span></h2>
+        <p>Identifique-se para iniciar a experiência de acompanhamento da cadeia produtiva.</p>
+        <div class="field"><label for="loginUser">Usuário</label><input id="loginUser" name="username" type="text" placeholder="Digite o usuário" autocomplete="off" required /></div>
+        <div class="field"><label for="loginPass">Senha de acesso</label><input id="loginPass" name="password" type="password" placeholder="Digite a senha" autocomplete="off" required /></div>
+        <div class="login-error" id="loginError" role="alert">Acesso não autorizado. Confira o usuário e a senha.</div>
+        <button class="primary-btn" type="submit">Liberar apresentação <span class="arrow">↗</span></button>
+        <div class="login-foot"><span>AMBIENTE DEMONSTRATIVO</span><button class="text-button" type="button" id="openSettingsLogin">⚙ Ajustes do apresentador</button></div>
+      </form>
+    </div>
+    <div class="demo-note">Experiência demonstrativa · Nenhum dado de acesso é enviado ou armazenado em servidor</div>
+  </section>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#inicio" aria-label="JBS início">
+        <span class="brand-mark">JBS</span>
+        <span><span class="brand-name">JBS</span><span class="brand-sub">JORNADA DO PRODUTO</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+        <a href="#visao-geral">Visão geral</a><a href="#producao">Produção</a><a href="#tempero">Padronização</a><a href="#logistica">Logística</a><a href="#cliente">Consumidor</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="nav-btn" id="openSettingsNav" type="button">⚙ Apresentador</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="progress-rail" aria-label="Progresso da apresentação">
+    <button class="active" data-target="inicio" aria-label="Início"><span class="progress-label">Início</span></button>
+    <button data-target="visao-geral" aria-label="Visão geral"><span class="progress-label">Visão geral</span></button>
+    <button data-target="producao" aria-label="Produção"><span class="progress-label">Produção</span></button>
+    <button data-target="corte" aria-label="Corte"><span class="progress-label">Corte</span></button>
+    <button data-target="tempero" aria-label="Tempero"><span class="progress-label">Tempero</span></button>
+    <button data-target="qualidade" aria-label="Qualidade"><span class="progress-label">Qualidade</span></button>
+    <button data-target="logistica" aria-label="Logística"><span class="progress-label">Logística</span></button>
+    <button data-target="cliente" aria-label="Cliente"><span class="progress-label">Cliente</span></button>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <img class="hero-photo" data-image="hero" alt="Linha industrial de processamento de aves" />
+      <div class="hero-shade"></div><div class="hero-grid"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow">JBS · Do processo ao consumidor</span>
+          <h1 class="display"><span>Frango a</span><span class="outline">passarinho.</span></h1>
+          <p>Não é só um produto. É uma sequência de etapas conectadas, em que organização, padronização e conservação ajudam a garantir que ele chegue ao destino em boas condições.</p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#visao-geral">Iniciar jornada <span class="arrow">↘</span></a>
+            <a class="ghost-link" href="#producao"><span>＋</span> Explorar processo</a>
+          </div>
+        </div>
+        <aside class="hero-side">
+          <div class="big-index">01—08</div><strong>Uma cadeia conectada</strong>
+          <p>Da preparação da matéria-prima à entrega no ponto de venda e à mesa do cliente.</p>
+        </aside>
+      </div>
+      <div class="container hero-bottom"><span>OPERATIONS / PRODUCT JOURNEY / BRASIL</span><span class="scroll-cue"><i></i> Role para acompanhar</span><span>SEQ. 001 / 008</span></div>
+    </section>
+
+    <section class="overview" id="visao-geral">
+      <div class="container">
+        <div class="overview-top reveal">
+          <div><span class="eyebrow">Visão geral do percurso</span><h2 class="display">Cada etapa<br>leva à próxima.</h2></div>
+          <p>O fluxo começa com a preparação dos frangos para a linha de corte. Depois, o produto passa pela separação dos cortes, tempero, padronização, conservação e distribuição até chegar ao consumidor.</p>
+        </div>
+        <div class="overview-flow reveal" aria-label="Etapas resumidas do processo">
+          <div class="flow-node"><div class="flow-dot">01</div><strong>Seleção</strong><span>Preparação e paletização</span></div>
+          <div class="flow-node"><div class="flow-dot">02</div><strong>Pendura</strong><span>Alimentação da linha</span></div>
+          <div class="flow-node"><div class="flow-dot">03</div><strong>Corte</strong><span>Separação dos cortes</span></div>
+          <div class="flow-node"><div class="flow-dot">04</div><strong>Esteira</strong><span>Movimentação do produto</span></div>
+          <div class="flow-node"><div class="flow-dot">05</div><strong>Tempero</strong><span>Dosagem e distribuição</span></div>
+          <div class="flow-node"><div class="flow-dot">06</div><strong>Pesagem</strong><span>Padrão e embalagem</span></div>
+          <div class="flow-node"><div class="flow-dot">07</div><strong>Expedição</strong><span>Conservação e despacho</span></div>
+          <div class="flow-node"><div class="flow-dot">08</div><strong>Cliente</strong><span>Recebimento e consumo</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="production dark-section section-pad" id="producao">
+      <div class="container">
+        <div class="section-title-row reveal">
+          <div class="section-head"><span class="eyebrow">01 / Preparação da produção</span><h2 class="display">Tudo começa<br>na <span class="accent">origem.</span></h2><p>Antes de virar frango a passarinho, a matéria-prima precisa entrar no fluxo correto de produção, com organização e identificação.</p></div>
+          <div class="section-index">01</div>
+        </div>
+        <div class="stage-grid">
+          <div class="stage-copy reveal">
+            <span class="eyebrow">Recebimento e abastecimento</span>
+            <h3>Preparar para<br>produzir.</h3>
+            <p>Os frangos selecionados seguem organizados para abastecer o processo. Conforme o fluxo informado pela equipe, a etapa inclui a saída da embalagem e a paletização para encaminhamento ao corte.</p>
+            <ul class="stage-list"><li>Seleção dos frangos que seguirão no processo.</li><li>Organização e paletização do material.</li><li>Abastecimento da próxima etapa com fluxo contínuo.</li></ul>
+            <div class="detail-pills"><span class="detail-pill">Organização</span><span class="detail-pill">Identificação</span><span class="detail-pill">Abastecimento</span></div>
+          </div>
+          <div class="stage-visual reveal"><img data-image="process" alt="Equipe e esteira em ambiente industrial de processamento de aves" loading="lazy" /><span class="visual-tag">Etapa 01 · preparação</span><div class="visual-caption"><strong>Preparação da linha</strong><span>Fluxo inicial</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cut-block" id="corte">
+      <div class="container cut-grid">
+        <div class="cut-copy reveal">
+          <span class="eyebrow">02 / Pendura e corte</span>
+          <h3 class="display">Precisão<br>em cada <span class="accent">corte.</span></h3>
+          <p>Depois da preparação, os frangos são pendurados e seguem para a separação das partes utilizadas no fluxo do produto. O trabalho da sala de corte exige ritmo, atenção e sincronismo entre as etapas.</p>
+          <div class="cut-items">
+            <div class="cut-item"><div class="cut-num">01</div><strong>Asa</strong><span>Separação</span></div>
+            <div class="cut-item"><div class="cut-num">02</div><strong>Peito</strong><span>Separação</span></div>
+            <div class="cut-item"><div class="cut-num">03</div><strong>Coxa</strong><span>Separação</span></div>
+          </div>
+        </div>
+        <div class="cut-visual reveal"><img data-image="cut" alt="Cortes de frango organizados" loading="lazy" /><div class="cut-badge">Ritmo<br>e precisão</div><div class="cut-visual-label">Linha de corte · Separação dos cortes</div></div>
+      </div>
+    </section>
+
+    <section class="seasoning section-pad" id="tempero">
+      <div class="container season-grid">
+        <div class="season-visual reveal"><img data-image="season" alt="Frango preparado com temperos" loading="lazy" /><div class="season-stamp">03 / Esteira + tempero</div><div class="season-caption">Uniformidade em cada lote.</div></div>
+        <div class="season-copy reveal">
+          <span class="eyebrow">03 / Processo de tempero</span>
+          <h3 class="display">O sabor<br>também pede<br><span class="accent">controle.</span></h3>
+          <p>Após a separação, os cortes seguem pela esteira até a etapa de tempero. A distribuição precisa ser uniforme e seguir a dosagem definida pelo padrão de produção da unidade.</p>
+          <div class="measure-row">
+            <div class="measure"><strong id="weightValue">1 kg</strong><span>Referência de peso informada</span></div>
+            <div class="measure"><strong id="seasonValue">8 g</strong><span>Referência de tempero informada</span></div>
+          </div>
+          <div class="validation-note">Os valores exibidos são referências repassadas para esta apresentação. Confirme a dosagem e o padrão vigente com a liderança ou documentação da unidade antes de apresentar.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quality" id="qualidade">
+      <div class="container">
+        <div class="quality-top reveal">
+          <div><span class="eyebrow">04 / Padronização e cuidado</span><h2 class="display">Qualidade não<br>é uma etapa.<br><span class="accent">É o caminho.</span></h2></div>
+          <p>Do processo interno até o transporte, cada transferência é uma oportunidade de preservar as condições do produto. Os controles específicos devem seguir os procedimentos oficiais da unidade.</p>
+        </div>
+        <div class="quality-grid">
+          <article class="quality-card reveal"><div class="quality-icon">01</div><h3>Padronização</h3><p>Manter o peso, a apresentação e a identificação conforme especificação do produto.</p></article>
+          <article class="quality-card reveal"><div class="quality-icon">02</div><h3>Embalagem íntegra</h3><p>Proteger o alimento e verificar as condições da embalagem antes da expedição.</p></article>
+          <article class="quality-card reveal"><div class="quality-icon">03</div><h3>Rastreabilidade</h3><p>Preservar as informações de lote e identificação necessárias ao acompanhamento.</p></article>
+          <article class="quality-card reveal"><div class="quality-icon">04</div><h3>Cadeia fria</h3><p>Manter as condições de conservação previstas durante armazenamento e transporte.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="logistics" id="logistica">
+      <div class="container logistics-grid">
+        <div class="logistics-visual reveal"><img data-image="truck" alt="Caminhão refrigerado para transporte de alimentos" loading="lazy" /><span class="visual-tag">05 / Distribuição</span><div class="visual-caption"><strong>Do centro de distribuição à loja</strong><span>Transporte controlado</span></div></div>
+        <div class="logistics-copy reveal">
+          <span class="eyebrow">05 / Armazenagem e transporte</span>
+          <h2 class="display">A jornada<br>continua <span class="accent">na estrada.</span></h2>
+          <p>Depois de preparado e liberado, o produto segue para armazenagem e expedição. Na distribuição, o transporte refrigerado e o cuidado no manuseio ajudam a preservar as condições do alimento até o recebimento pelo cliente comercial.</p>
+          <div class="logistics-checks"><div class="logistics-check"><span class="check">✓</span> Armazenamento conforme o padrão de conservação.</div><div class="logistics-check"><span class="check">✓</span> Carregamento e transporte com controle da cadeia fria.</div><div class="logistics-check"><span class="check">✓</span> Entrega com embalagem e identificação preservadas.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="last-mile" id="cliente">
+      <div class="container">
+        <div class="last-mile-head reveal">
+          <div><span class="eyebrow">06 / Chegada ao consumidor</span><h2 class="display">Da indústria<br>à <span class="accent">sua casa.</span></h2></div>
+          <p>O percurso só termina quando o produto chega ao destino. O cuidado continua no recebimento, no armazenamento do ponto de venda e na conservação feita pelo consumidor.</p>
+        </div>
+        <div class="delivery-path reveal">
+          <div class="delivery-step"><div class="delivery-point">01</div><h3>Expedição</h3><p>Produto separado, identificado e preparado para sair da indústria.</p></div>
+          <div class="delivery-step"><div class="delivery-point">02</div><h3>Distribuição</h3><p>Transporte e movimentação com conservação conforme o padrão aplicável.</p></div>
+          <div class="delivery-step"><div class="delivery-point">03</div><h3>Ponto de venda</h3><p>Recebimento, conferência e armazenamento pelo estabelecimento.</p></div>
+          <div class="delivery-step"><div class="delivery-point">04</div><h3>Casa do cliente</h3><p>O consumidor leva o produto e segue as orientações de conservação e preparo.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="finale">
+      <div class="container">
+        <div class="finale-grid">
+          <div class="reveal">
+            <span class="eyebrow">JBS · Resultado da jornada</span>
+            <h2 class="display">Da linha<br><span>à mesa.</span></h2>
+            <p>Por trás de cada embalagem existe uma cadeia de pessoas, processos e cuidados. Quando as etapas trabalham conectadas, o produto pode seguir seu caminho até o consumidor com qualidade e segurança.</p>
+            <a href="#inicio" class="primary-btn presentation-restart">Rever apresentação <span class="arrow">↗</span></a>
+          </div>
+          <div class="finale-image reveal"><img data-image="meal" alt="Frango a passarinho servido à mesa" loading="lazy" /></div>
+        </div>
+        <div class="finale-statement"><span>JBS / JORNADA DO FRANGO A PASSARINHO</span><span>Da produção ao consumidor — cada etapa importa.</span><span>FIM DA SEQUÊNCIA / 008</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><span>JBS · APRESENTAÇÃO EDUCATIVA</span><span>Imagens ilustrativas. Ajuste o conteúdo ao processo real da unidade.</span></div></footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="Voltar ao topo">↑</button>
+
+  <!-- Painel do apresentador: troca de credenciais, imagens e valores sem editar o HTML. -->
+  <div class="settings-backdrop" id="settingsBackdrop"></div>
+  <aside class="settings-panel" id="settingsPanel" aria-label="Configurações da apresentação" aria-hidden="true">
+    <div class="settings-head"><div><span class="eyebrow">Modo apresentador</span><h2>Personalizar experiência</h2></div><button class="close-settings" id="closeSettings" type="button" aria-label="Fechar">×</button></div>
+    <form id="settingsForm">
+      <div class="settings-group">
+        <h3>01 / Acesso demonstrativo</h3>
+        <div class="field"><label for="settingUsername">Usuário da apresentação</label><input id="settingUsername" type="text" /></div>
+        <div class="field"><label for="settingPassword">Senha da apresentação</label><input id="settingPassword" type="text" /></div>
+        <small class="settings-small-note">Este login é apenas cenográfico e funciona no próprio navegador. Não use senhas reais.</small>
+      </div>
+      <div class="settings-group">
+        <h3>02 / Imagens da apresentação</h3>
+        <div class="field"><label for="settingHero">Imagem principal / capa</label><input id="settingHero" type="url" placeholder="https://..." /><small>Foto de destaque na tela inicial e no topo da jornada.</small></div>
+        <div class="field"><label for="settingProcess">Seleção e preparação</label><input id="settingProcess" type="url" placeholder="https://..." /></div>
+        <div class="field"><label for="settingCut">Corte e separação</label><input id="settingCut" type="url" placeholder="https://..." /></div>
+        <div class="field"><label for="settingSeason">Esteira e tempero</label><input id="settingSeason" type="url" placeholder="https://..." /></div>
+        <div class="field"><label for="settingTruck">Transporte refrigerado</label><input id="settingTruck" type="url" placeholder="https://..." /></div>
+        <div class="field"><label for="settingMeal">Produto chegando à mesa</label><input id="settingMeal" type="url" placeholder="https://..." /></div>
+      </div>
+      <div class="settings-group">
+        <h3>03 / Valores de referência</h3>
+        <div class="field"><label for="settingWeight">Peso informado</label><input id="settingWeight" type="text" placeholder="1 kg" /></div>
+        <div class="field"><label for="settingSeasoning">Dosagem de tempero informada</label><input id="settingSeasoning" type="text" placeholder="8 g" /></div>
+      </div>
+      <div class="settings-actions"><button class="secondary-btn" id="resetSettings" type="button">Restaurar padrão</button><button class="primary-btn" type="submit">Salvar alterações</button></div>
+    </form>
+    <p class="settings-notice">As alterações ficam salvas neste navegador (localStorage). Para levar a apresentação para outro computador, copie o arquivo <b>index.html</b> e configure novamente ou altere as constantes no início do JavaScript.</p>
+  </aside>
+  <div class="toast" id="toast" role="status">Configurações salvas.</div>
+
+  <!-- Comportamentos: login demonstrativo, painel, imagens e navegação. -->
+  <script src="script.js" defer></script>
+</body>
+</html>
