@@ -20,7 +20,7 @@
    --------------------------------------------------------------------- */
 const DEFAULT_CONFIG = {
   login: {
-    username: 'ola',
+    username: 'Amelhorequipe',
     password: 'jbs'
   },
   labels: {
