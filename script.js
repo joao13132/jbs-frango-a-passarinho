@@ -29,7 +29,7 @@ const DEFAULT_CONFIG = {
   },
   images: {
     hero: 'https://www.prumyslovaautomatizace.com/content_data/article/3255/medium/2-DSC05668.jpg',
-    process: 'https://media.gazetadopovo.com.br/2012/08/e65bf9158cc154801071e38c12a6e7f7-gpMedium.jpg',
+    process: 'blob:https://web.whatsapp.com/3baa1611-f940-4a29-81ed-c4272d4d0fd0',
     cut: 'https://www.musclefood.com/cdn/shop/products/mf-Diced-Chicken-Breast-200g-MF_C157_1398x1400.jpg?v=1709049236',
     season: 'https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/chicken_seasoning.jpg',
     truck: 'https://llbfoods.com/images/wholesale-ice-cream/reefer-truck-cold-chain.webp',
